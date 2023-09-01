@@ -28,6 +28,17 @@ store = {
         },
       },
     },
+    groupEvents: {
+      [eventId]: {
+        eventData,
+        Group: {
+          groupData,
+        },
+        Venue: {
+          venueData,
+        },
+      },
+    },
     // In this slice we have much more info about the event than in the allEvents slice.
     singleEvent: {
       eventData,
